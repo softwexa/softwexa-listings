@@ -78,6 +78,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 ## Turkish directories (TR)
 
+- Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
+
 - HeryerOfis — https://heryerofis.com/firma/softwexa (live, dofollow)
 
 - İlan Rehberim — https://ilanrehberim.com/listing/softwexa-dynamics-365-fo-erp-crm-entegrasyonu/ (live)
