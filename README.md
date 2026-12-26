@@ -1,0 +1,80 @@
+# SoftWexa — Directory Listings & Profiles
+
+Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/CRM integrations and factory shop-floor software) is listed across startup, SaaS, AI and business directories.
+
+- Website: <https://www.softwexa.com>
+- Company: SoftWexa LLC — 1209 Mountain Road PL NE, STE R, Albuquerque, NM 87110, United States
+- Contact: hello@softwexa.com
+- LinkedIn: <https://www.linkedin.com/company/softwexa/>
+- X: <https://x.com/softwexa_com>
+
+## Verified live listings
+
+| Directory | Listing |
+| --- | --- |
+| AI Finder Guru | https://aifinderguru.com/ai-tool/softwexa/ |
+| AI SaaS | https://ai-saas.org/projects/softwexa |
+| AI Tools Free.today | https://aitoolsfree.today/tools/6b5e30c0-f465-437d-a5ee-075fed596846 |
+| AZN8 Directory | https://azn8.com/listing/softwexa |
+| Brownbook | https://www.brownbook.net/business/56505346/softwexa-llc |
+| BuildHop | https://buildhop.io/discover?productId=59b82540-bbb5-4661-8081-cba9c9509f79 |
+| BusinessHunt | https://businesshunt.co/businesses/softwexa |
+| CurlShip | https://curlship.com/l/19885 |
+| DevElif | https://develif.com/s/softwexa |
+| DEV Community | https://dev.to/softwexa_llc |
+| HackerNoon | https://app.hackernoon.com/articles/6b2d4b2ae9046d81ca08cb36 |
+| IndiHunt | https://indihunt.in/products/softwexa |
+| JunkStartups | https://junkstartups.com/startups/softwexa |
+| Launch List | https://www.launch-list.org/product/softwexa |
+| Launcholio | https://launcholio.com/product/softwexa |
+| ListMyAI | https://listmyai.com/tools/softwexa |
+| Not Human Search | https://nothumansearch.ai/site/softwexa.com |
+| OpenUpvote | https://openupvote.com/project/softwexa |
+| Pro Launch | https://prolaunch.net/projects/softwexa |
+| RankInPublic | https://rankinpublic.xyz/products/www.softwexa.com |
+| SaaShelf | https://saashelf.com/launches/softwexa |
+| Shipyard HQ | https://shipyardhq.dev/products/softwexa |
+| StartupRanked | https://startupranked.com/startup/softwexa |
+| Toolfound | https://toolfound.com/tool/softwexa |
+| Listed Startups | https://listedstartups.com/companies/softwexa |
+
+## Other profiles
+
+- GoodFirms — https://www.goodfirms.co/company/softwexa
+- CompAtlas — https://compatlas.com.tr
+- SaaSHub — https://www.saashub.com/softwexa
+- Crunchbase — https://www.crunchbase.com/organization/softwexa
+- StackShare — https://stackshare.io/softwexa
+- G2 — https://www.g2.com/sellers/softwexa
+- Clutch — https://clutch.co/profile/softwexa
+- The Manifest — https://themanifest.com/company/softwexa
+- RightFirms — https://www.rightfirms.co/company/softwexa
+- SelectedFirms — https://selectedfirms.co/company/softwexa
+- Hotfrog — https://www.hotfrog.com/company/softwexa
+- Wikidata — https://www.wikidata.org/wiki/Q142912913
+- Medium — https://medium.com/@softwexa-llc
+- Indie Hackers — https://www.indiehackers.com/product/softwexa
+- PeerPush — https://peerpush.com
+- TinyLaunch — https://www.tinylaunch.com
+- USA Business Directory — https://www.usabusinessdirectoryonline.com
+- LinkCentre — https://www.linkcentre.com
+- Uneed — https://www.uneed.best
+- DevHunt — https://devhunt.org
+- ExactSeek — https://www.exactseek.com
+- Jayde — https://www.jayde.com
+- Founders Page — https://founders.page
+- Viesearch — https://www.viesearch.com
+- StartupInspire — https://www.startupinspire.com
+- VibeRank — https://viberank.dev
+- SaasList — https://saaslist.io
+- Cut & Ship — https://cutandship.ai
+- Directree — https://directree.io
+- A-Z Business Finder — https://a-zbusinessfinder.com
+- USA Business Search — https://usabusinesssearch.com
+- SaaSuji — https://saasuji.com
+- Viral Bucket — https://myviralbucket.com
+- Stepthrough (Ynteractive) — https://ynteractive.com/content/ai-tools/submit
+
+## About
+
+SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ERP and CRM integrations (Dolibarr, Odoo, Azure Functions, Power Platform, dual-write, OData) and factory shop-floor software for manufacturers and distributors, plus self-hosted products such as Tincup (shared WhatsApp Cloud API inbox) and Dolibarr Suite v2.0.
