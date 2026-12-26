@@ -78,6 +78,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 ## Turkish directories (TR)
 
+- Türk Ticaret Rehberi — https://turkticaretrehberi.com/tr/sirket/bilgi-teknolojileri-softwexa (live, nofollow + JSON-LD sameAs)
+
 - Firma Bul Ekle — https://firmabulekle.com/softwexa/ (live)
 - CompAtlas — https://compatlas.com.tr (claimed profile)
 - FirmaRehberinde — https://www.firmarehberinde.com/panel/firma/1130/ (pending approval)
