@@ -101,9 +101,9 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 ## Public index posts
 
-- DEV Community — https://dev.to/softwexa_llc/softwexa-on-ai-startup-directories-a-public-index-of-listings-2026-588i
-- GitHub Pages copy — https://softwexa.github.io/softwexa-listings/
-- Telegra.ph copy — https://telegra.ph/SoftWexa--Directory-Listings--Profiles-Public-Index-12-26
+- [DEV Community](https://dev.to/softwexa_llc/softwexa-on-ai-startup-directories-a-public-index-of-listings-2026-588i)
+- [GitHub Pages copy](https://softwexa.github.io/softwexa-listings/)
+- [Telegra.ph copy](https://telegra.ph/SoftWexa--Directory-Listings--Profiles-Public-Index-12-26)
 
 ## About
 
