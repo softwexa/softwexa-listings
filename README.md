@@ -79,13 +79,9 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
-
 - HeryerOfis — https://heryerofis.com/firma/softwexa (live, dofollow)
-
 - İlan Rehberim — https://ilanrehberim.com/listing/softwexa-dynamics-365-fo-erp-crm-entegrasyonu/ (live)
-
 - Türk Ticaret Rehberi — https://turkticaretrehberi.com/tr/sirket/bilgi-teknolojileri-softwexa (live, nofollow + JSON-LD sameAs)
-
 - Firma Bul Ekle — https://firmabulekle.com/softwexa/ (live)
 - CompAtlas — https://compatlas.com.tr (claimed profile)
 - FirmaRehberinde — https://www.firmarehberinde.com/panel/firma/1130/ (pending approval)
@@ -104,6 +100,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - İşletme Rehberi — https://isletmerehberi.web.tr (pending approval)
 - Firma Rehber — https://firmarehber.net.tr (pending approval)
 - En İyi Şirketler — https://eniyisirketler.com.tr (pending approval)
+- Firma Tanıt — https://firmanitanit.com (pending approval, firma 885)
 
 ## Public index posts
 
