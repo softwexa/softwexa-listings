@@ -93,6 +93,9 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Usat Firma Rehberi — https://usat.org.tr (pending approval)
 - Bab Firma Rehberi — https://bab.org.tr (pending approval)
 - Firmaonline — https://www.firmaonline.com.tr (submission not confirmed)
+- İşletme Rehberi — https://isletmerehberi.web.tr (pending approval)
+- Firma Rehber — https://firmarehber.net.tr (pending approval)
+- En İyi Şirketler — https://eniyisirketler.com.tr (pending approval)
 
 ## Public index posts
 
