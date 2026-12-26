@@ -87,6 +87,12 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Lider Firma — https://liderfirma.com (draft saved)
 - Sektortime — https://sektortime.com.tr (pending)
 - DalilTools (TR/AR/EN) — https://daliltools.com (pending review)
+- Kurumsal Firma Rehberi — https://www.kurumsalfirmarehberi.com (pending approval)
+- Türkiye Firma Rehberi — https://turkiyefirmarehberi.com (pending approval)
+- FirmaSec — https://www.firmasec.com/firma-ozel/new-firms/522 (pending approval)
+- Usat Firma Rehberi — https://usat.org.tr (pending approval)
+- Bab Firma Rehberi — https://bab.org.tr (pending approval)
+- Firmaonline — https://www.firmaonline.com.tr (submission not confirmed)
 
 ## Public index posts
 
