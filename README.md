@@ -75,6 +75,24 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Viral Bucket — https://myviralbucket.com
 - Stepthrough (Ynteractive) — https://ynteractive.com/content/ai-tools/submit
 
+
+## Turkish directories (TR)
+
+- Firma Bul Ekle — https://firmabulekle.com/softwexa/ (live)
+- CompAtlas — https://compatlas.com.tr (claimed profile)
+- FirmaRehberinde — https://www.firmarehberinde.com/panel/firma/1130/ (pending approval)
+- FirmaSor — https://firmasor.com (pending approval)
+- Sektör Dizini — https://www.sektordizini.com (pending approval)
+- Trisrehberim — https://trisrehberim.com.tr (pending review)
+- Lider Firma — https://liderfirma.com (draft saved)
+- Sektortime — https://sektortime.com.tr (pending)
+- DalilTools (TR/AR/EN) — https://daliltools.com (pending review)
+
+## Public index posts
+
+- DEV Community — https://dev.to/softwexa_llc/softwexa-on-ai-startup-directories-a-public-index-of-listings-2026-588i
+- GitHub Pages copy — https://softwexa.github.io/softwexa-listings/
+
 ## About
 
 SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ERP and CRM integrations (Dolibarr, Odoo, Azure Functions, Power Platform, dual-write, OData) and factory shop-floor software for manufacturers and distributors, plus self-hosted products such as Tincup (shared WhatsApp Cloud API inbox) and Dolibarr Suite v2.0.
