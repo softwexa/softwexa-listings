@@ -36,6 +36,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Pro Launch | https://prolaunch.net/projects/softwexa |
 | RankInPublic | https://rankinpublic.xyz/products/www.softwexa.com |
 | SaaShelf | https://saashelf.com/launches/softwexa |
+| Seo Guide | https://www.seoguide.com.tr/softwexa |
 | Shipyard HQ | https://shipyardhq.dev/products/softwexa |
 | StartupRanked | https://startupranked.com/startup/softwexa |
 | Toolfound | https://toolfound.com/tool/softwexa |
@@ -170,7 +171,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Unmanned Magazine (TR) — https://unmannedmagazine.com/tr/companies/add/ (başvuru gönderildi, editör incelemesi)
 - Kurumsal Türkiye — https://kurumsalturkiye.com/panel/firma/36 (editör onayı bekliyor)
 - Firmaİlan — https://firmailan.com.tr/hesabim/ilanlarim (ilan gönderildi, onay bekliyor)
-- Seo Guide — https://www.seoguide.com.tr/users/add.php (firma_id 936, onay bekliyor)
+- Seo Guide — https://www.seoguide.com.tr/softwexa (CANLI, onaylandı)
 - Alo118 — https://www.alo118.com/firma-ekle-onay (5 adımlı kayıt gönderildi, incelenecek)
 - Firmahizmeti — https://www.firmahizmeti.com/firma-ekle/tamam (10 adımlı başvuru gönderildi, onay bekliyor)
 - findclient — https://findclient.tr/tesekkurler (başvuru alındı, e-posta ile dönüş)
