@@ -120,6 +120,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Şirket Kaydet — https://sirketkaydet.com/firma-gonder/ (draft gönderildi, onay bekliyor)
 - Kobi Kaydet — https://kobikaydet.com/firma-gonder/ (draft gönderildi, onay bekliyor)
 - Firma Dizin — https://firmadizin.com/firma-gonder/ (draft gönderildi, onay bekliyor)
+- Anadolu Rehberim — https://anadolurehberim.com/firma-kaydet/ (kayıt alındı, admin onayı bekliyor)
 
 ## Public index posts
 
