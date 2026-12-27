@@ -318,3 +318,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Firma Rehber (firmarehber.web.tr) — https://firmarehber.web.tr/firma-ekle/ (base64 PNG captcha 2captcha ile çözüldü; günlük başvuru limiti — yarın tekrar)
 
 - E-Firma Rehberi — https://www.efirmarehberi.com.tr/firma-ekle/ (referans kodu zorunlu — telefonla alınıyor)
+
+- 222 Rehber — https://222rehber.com/kayit-ol/ (kayıt butonu POST tetiklemedi, reklam vignette)
