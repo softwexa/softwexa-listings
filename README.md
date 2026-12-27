@@ -172,6 +172,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firmaİlan — https://firmailan.com.tr/hesabim/ilanlarim (ilan gönderildi, onay bekliyor)
 - Seo Guide — https://www.seoguide.com.tr/users/add.php (firma_id 936, onay bekliyor)
 - Alo118 — https://www.alo118.com/firma-ekle-onay (5 adımlı kayıt gönderildi, incelenecek)
+- Firmahizmeti — https://www.firmahizmeti.com/firma-ekle/tamam (10 adımlı başvuru gönderildi, onay bekliyor)
 
 ## Public index posts
 
