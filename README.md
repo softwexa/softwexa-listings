@@ -53,6 +53,13 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Kick Product | https://kickproduct.com/products/softwexa |
 | FirmaKontrol | https://www.firmakontrol.com/softwexa |
 | Firma.Tr | http://firma.tr/istanbul/adalar/softwexa |
+| LaunchWren | https://launchwren.com/p/softwexa |
+| StartupBase | https://startupbase.io/@softwexa |
+| FirmaSor | https://firmasor.com/istanbul/adalar/firma/softwexa-2552073 |
+| LaunchVoid | https://www.launchvoid.com/startup/softwexa |
+| Versily | https://versily.com/products/softwexa |
+| eTooly | https://etooly.eu/tools/softwexa |
+| NoonLaunch | https://noonlaunch.com/product/softwexa |
 
 ## Other profiles
 
