@@ -167,6 +167,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Tanıt — https://firmatanit.com/isletme-kaydi.html (başvuru alındı)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 - Rehber Şirket — https://rehbersirket.com.tr/firma-ekle/ (başvuru mevcut/kuyrukta; moderasyon bekliyor)
+- Unmanned Magazine (TR) — https://unmannedmagazine.com/tr/companies/add/ (başvuru gönderildi, editör incelemesi)
 
 ## Public index posts
 
