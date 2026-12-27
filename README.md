@@ -218,3 +218,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Ankara Kobi — https://ankarakobi.com.tr/panel (SoftWexa, panel 'yayında' diyor — 81 İl Firmalar)
 
 - Kobi Aktüel — https://www.kobiaktuel.com.tr/firma-rehberi/firmaekle.html (SoftWexa, onay için gönderildi)
+
+- UmayNow — https://www.umaynow.com/tr/company/new (hesap+e-posta doğrulandı; şirket sayfası: Oluştur disabled)
