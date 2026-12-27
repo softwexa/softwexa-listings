@@ -233,3 +233,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Karabük Rehberi — https://karabukrehberi.com/firma-ekle/ (WhatsApp/telefon ile başvuru; web formu yok)
 
 - Mardin Arena — https://mardinarena.com/isletmeler-icin/ekle (SoftWexa 'Talebiniz alındı.')
+
+- RehberGölbaşı — https://www.rehbergolbasi.com/isletme-ekle (başvuru gönderilemedi hatası)
