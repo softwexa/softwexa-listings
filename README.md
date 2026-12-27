@@ -161,6 +161,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firmatelefon — https://firmatelefon.com/softwexa (kayıt oldu, e-posta doğrulaması bekliyor)
 - Firma Rehberiniz — https://firmarehberiniz.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
 - FirmaReklamlari — https://firmareklamlari.com/business/add.php (onay bekliyor, 24 saat içinde otomatik yayın)
+- Firmalar.net — https://firmalar.net/hesabim (başvuru incelemede)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
