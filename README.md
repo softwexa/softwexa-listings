@@ -108,6 +108,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Zinn Hub — https://zinnhub.com/launches/submit/ (Turnstile headless'ta takıldı, gönderilemedi)
 
+- KeelTools — https://keeltools.com/submit/ (SoftWexa, submitted 201)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
