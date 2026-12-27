@@ -65,6 +65,19 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Şebin360 | https://sebin360.com/isletme/softwexa |
 | Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — bulut.cfd | https://bulut.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — gezirehberim.cfd | https://gezirehberim.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — yoltarifi.cfd | https://yoltarifi.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — bilgiler.cfd | https://bilgiler.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — optik.cfd | https://optik.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — portakal.cfd | https://portakal.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — rotahaber.cfd | https://rotahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — haberburada.cfd | https://haberburada.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — hepsihaber.cfd | https://hepsihaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — evdeneve.cfd | https://evdeneve.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — urunuincele.cfd | https://urunuincele.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — canliakis.cfd | https://canliakis.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — portaloyun.cfd | https://portaloyun.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | WEBTE City | https://webtecity.com/index.php?option=com_webtebusiness&view=business&id=4258 |
 | eTooly | https://etooly.eu/tools/softwexa |
 | NoonLaunch | https://noonlaunch.com/product/softwexa |
