@@ -229,3 +229,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Eryaman.biz — https://eryaman.biz/firma-ekle (SoftWexa ön kayıt tamamlandı)
 
 - Karabük Rehberi — https://karabukrehberi.com/firma-ekle/ (WhatsApp/telefon ile başvuru; web formu yok)
+
+- Mardin Arena — https://mardinarena.com/isletmeler-icin/ekle (SoftWexa 'Talebiniz alındı.')
