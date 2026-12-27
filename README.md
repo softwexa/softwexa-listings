@@ -104,6 +104,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - 81 İl Firmalar — https://81ilfirmalar.com.tr (pending approval)
 - FirmaAtlas — https://firmaatlas.com (submitted 201, Google Indexing otomasyonu; profil onayda)
 - KurumsalFirma.net — https://kurumsalfirma.net/Ucretsiz-Firma-Ekle (Kayıt Başarılı, onay bekliyor)
+- AMCHAM Dijital Rehber — https://amcham.org.tr/site-ekle/ (Başvurunuz alındı, editör incelemesi)
 
 ## Public index posts
 
