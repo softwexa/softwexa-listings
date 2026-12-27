@@ -131,6 +131,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - En Firma — https://enfirma.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
 - FirmaKontrol — https://www.firmakontrol.com/firma-ekle (başvuru alındı, incelemede)
 - SiteKayıt (aramakaydet.com) — https://aramakaydet.com/ekle (başvuru alındı, editör incelemesi)
+- DijitalRehber — https://www.dijitalrehber.com/firmakayit (firma kaydı alındı, incelemede)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
