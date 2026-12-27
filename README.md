@@ -64,6 +64,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | BenimKobim | https://benimkobim.com/firmalar/softwexa |
 | Şebin360 | https://sebin360.com/isletme/softwexa |
 | Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
+| Firma Tanıt | https://firmanitanit.com/firmalar/softwexa |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | KolayKaydet | https://kolaykaydet.com.tr/softwexa |
 | Şirket Burada | https://sirketburada.com/firma/softwexa |
@@ -205,7 +206,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - İşletme Rehberi — https://isletmerehberi.web.tr (pending approval)
 - Firma Rehber — https://firmarehber.net.tr (pending approval)
 - En İyi Şirketler — https://eniyisirketler.com.tr (pending approval)
-- Firma Tanıt — https://firmanitanit.com (pending approval, firma 885)
+- Firma Tanıt — https://firmanitanit.com/firmalar/softwexa (CANLI, onaylandı)
 - 81 İl Firmalar — https://81ilfirmalar.com.tr (pending approval)
 - FirmaAtlas — https://firmaatlas.com (submitted 201, Google Indexing otomasyonu; profil onayda)
 - KurumsalFirma.net — https://www.kurumsalfirma.net/firma/SoftWexa/18397 (live, onaylandı)
