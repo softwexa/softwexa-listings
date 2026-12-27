@@ -164,6 +164,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - FirmaReklamlari — https://firmareklamlari.com/business/add.php (onay bekliyor, 24 saat içinde otomatik yayın)
 - Firmalar.net — https://firmalar.net/hesabim (başvuru incelemede)
 - BenimKobim — https://benimkobim.com/firma-ekle (incelemeye gönderildi)
+- Firma Tanıt — https://firmatanit.com/isletme-kaydi.html (başvuru alındı)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
