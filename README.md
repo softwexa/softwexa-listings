@@ -26,6 +26,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | HackerNoon | https://app.hackernoon.com/articles/6b2d4b2ae9046d81ca08cb36 |
 | ERP Yazılımları | https://www.erpyazilimlari.com/firmalar/f/softwexa |
 | Firma Rehberi Ekle | https://www.firmarehberiekle.gen.tr/firmalar/softwexa/ |
+| HizmetNet | https://www.hizmetnet.com/firma/379/SoftWexa/ |
 | Türkiye Sanayi Siteleri | https://turkiyesanayisiteleri.com/firma/softwexa |
 | FirmaNex | https://www.firmanex.com.tr/firma/softwexa |
 | IndiHunt | https://indihunt.in/products/softwexa |
@@ -171,7 +172,6 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
-- HizmetNet — https://www.hizmetnet.com/firma-ekle/ (Firma Kaydedildi; yayın durumu kontrol edilecek)
 - Firma Bul — https://firmabul.tr/hesabim (başvuru alındı, yönetici onayı bekliyor)
 - 118 Rehber — https://118rehber.com.tr/firma-ekle/ (başvuru alındı, bilgi kontrolü bekliyor)
 - Okyanus Rehber — https://okyanusrehber.com/vendor/package-list (vendor hesabı doğrulandı; ilan için ücretli paket — Silver 9₺/ay)
