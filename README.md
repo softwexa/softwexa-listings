@@ -28,6 +28,10 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Firma Rehberi Ekle | https://www.firmarehberiekle.gen.tr/firmalar/softwexa/ |
 | HizmetNet | https://www.hizmetnet.com/firma/379/SoftWexa/ |
 | Digital Intelligence Review | https://digitalintelligence.review/company/softwexa |
+| GetApp | https://www.getapp.com/software/2421349/wexaflow |
+| Slashdot | https://slashdot.org/software/p/WexaFlow/ |
+| Software Advice | https://www.softwareadvice.com/product/817260-WexaFlow/ |
+| TopBusinessSoftware | https://topbusinesssoftware.com/products/WexaFlow/reviews/ |
 | SEM Firms | https://www.semfirms.com/profile/softwexa-llc |
 | SourceForge | https://sourceforge.net/software/product/WexaFlow/ |
 | Rabotaem! | https://rabotaem.app/u/softwexa |
