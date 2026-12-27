@@ -167,6 +167,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- AnkaraEsnaf — https://ankaraesnaf.com/firma-ekle/ (başvuru alındı, editör doğrulaması bekliyor)
 - Sektör Listesi — https://www.sektorlistesi.com.tr/firma-paneli/profil (incelemede)
 - İşletme Atlası — https://www.isletmeatlas.com.tr/firma-paneli/profil (incelemede)
 - Adres Kadı | Firma Rehberi — https://adreskaydi.com/firma-ekle (firma eklendi, aktifleştirme bekliyor)
