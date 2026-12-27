@@ -235,3 +235,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Mardin Arena — https://mardinarena.com/isletmeler-icin/ekle (SoftWexa 'Talebiniz alındı.')
 
 - RehberGölbaşı — https://www.rehbergolbasi.com/isletme-ekle (başvuru gönderilemedi hatası)
+
+- Atad.org.tr — https://atad.org.tr/kayit-formu/ (SoftWexa kaydı — 'Bu adres rehberde kayıtlı')
