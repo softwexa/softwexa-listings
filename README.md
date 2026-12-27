@@ -65,6 +65,22 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Şebin360 | https://sebin360.com/isletme/softwexa |
 | Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — nakilhaber.cfd | https://nakilhaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — antalyaanlik.cfd | https://antalyaanlik.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — ankarahaber.cfd | https://ankarahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — kirmizihaber.cfd | https://kirmizihaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — bursahaber.cfd | https://bursahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — portgamer.cfd | https://portgamer.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — kafahaber.cfd | https://kafahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — sohbetodasi.cfd | https://sohbetodasi.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — kocaelihaber.cfd | https://kocaelihaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — nakliyat.cfd | https://nakliyat.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — parcahaber.cfd | https://parcahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — yolhaber.cfd | https://yolhaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — istanbulhaber.cfd | https://istanbulhaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — portalpark.cfd | https://portalpark.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — izmirhaber.cfd | https://izmirhaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Connect TR — baskentsondakika.cfd | https://baskentsondakika.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | Connect TR — bulut.cfd | https://bulut.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | Connect TR — gezirehberim.cfd | https://gezirehberim.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | Connect TR — yoltarifi.cfd | https://yoltarifi.cfd/firma-rehberi/firma/softwexa-istanbul/ |
