@@ -19,6 +19,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Brownbook | https://www.brownbook.net/business/56505346/softwexa-llc |
 | BuildHop | https://buildhop.io/discover?productId=59b82540-bbb5-4661-8081-cba9c9509f79 |
 | BusinessHunt | https://businesshunt.co/businesses/softwexa |
+| CRM Yazılımları | https://www.crmyazilimlari.com/firmalar/f/softwexa |
 | CurlShip | https://curlship.com/l/19885 |
 | DevElif | https://develif.com/s/softwexa |
 | DEV Community | https://dev.to/softwexa_llc |
