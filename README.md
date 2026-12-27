@@ -52,6 +52,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Türk5 | https://www.turk5.com/?post_type=listing_type&p=95619 |
 | Kick Product | https://kickproduct.com/products/softwexa |
 | FirmaKontrol | https://www.firmakontrol.com/softwexa |
+| Firma.Tr | http://firma.tr/istanbul/adalar/softwexa |
 
 ## Other profiles
 
