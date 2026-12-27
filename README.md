@@ -169,6 +169,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- 118 Rehber — https://118rehber.com.tr/firma-ekle/ (başvuru alındı, bilgi kontrolü bekliyor)
 - Okyanus Rehber — https://okyanusrehber.com/vendor/package-list (vendor hesabı doğrulandı; ilan için ücretli paket — Silver 9₺/ay)
 - Türkiye Sarı Sayfalar — https://turkiyesarisayfalar.com/firma-ekle/ (başvuru iletildi, editör onayı bekliyor)
 - Firma Anahtarı — https://firmaanahtari.com/firma-ekle (başvuru alındı, editör onayı bekliyor)
