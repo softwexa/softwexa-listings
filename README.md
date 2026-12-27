@@ -120,7 +120,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - FirmaSec — https://www.firmasec.com/firma-ozel/new-firms/522 (pending approval)
 - Usat Firma Rehberi — https://usat.org.tr (pending approval)
 - Bab Firma Rehberi — https://bab.org.tr (pending approval)
-- Firmaonline — https://www.firmaonline.com.tr (submission not confirmed)
+- FirmaOnline — https://www.firmaonline.com.tr/hesabim/firmalarim (Softwexa ONAY BEKLİYOR)
 - İşletme Rehberi — https://isletmerehberi.web.tr (pending approval)
 - Firma Rehber — https://firmarehber.net.tr (pending approval)
 - En İyi Şirketler — https://eniyisirketler.com.tr (pending approval)
