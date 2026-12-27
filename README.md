@@ -128,6 +128,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Bilgi Rehberi 360 — https://bilgirehberi360.com.tr/firma-kaydi-formu/ (kayıt oluştu, onay bekliyor)
 
+- Şirket Burada — https://sirketburada.com/panel/profil (SoftWexa, onay bekliyor)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
