@@ -351,3 +351,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - 222 Rehber — https://222rehber.com/kayit-ol/ (kayıt butonu POST tetiklemedi, reklam vignette)
 
 - Firma Bulucu — https://www.firmabulucu.com/panel/login/ (kayıt POST 500)
+
+- ISVA — https://isva.org.tr/firmanizi-kaydedin/ (form POST 500)
