@@ -65,6 +65,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Şebin360 | https://sebin360.com/isletme/softwexa |
 | Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
+| Şirket Burada | https://sirketburada.com/firma/softwexa |
+| Firma Telefon | https://www.firmatelefon.com/firmalar/softwexa_12573.html |
 | Connect TR — nakilhaber.cfd | https://nakilhaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | Connect TR — antalyaanlik.cfd | https://antalyaanlik.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | Connect TR — ankarahaber.cfd | https://ankarahaber.cfd/firma-rehberi/firma/softwexa-istanbul/ |
@@ -158,7 +160,6 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Bilgi Rehberi 360 — https://bilgirehberi360.com.tr/firma-kaydi-formu/ (kayıt oluştu, onay bekliyor)
 
-- Şirket Burada — https://sirketburada.com/panel/profil (SoftWexa, onay bekliyor)
 
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
