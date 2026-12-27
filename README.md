@@ -237,3 +237,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - RehberGölbaşı — https://www.rehbergolbasi.com/isletme-ekle (başvuru gönderilemedi hatası)
 
 - Atad.org.tr — https://atad.org.tr/kayit-formu/ (SoftWexa kaydı — 'Bu adres rehberde kayıtlı')
+
+- Bizim Şehrimiz — https://bizimsehrimiz.com/hesabim/kayit?tur=firma (Turnstile headless takıldı)
