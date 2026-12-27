@@ -66,6 +66,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
 | Firma Tanıt | https://firmanitanit.com/firmalar/softwexa |
 | İşyeri Maps | https://isyerimaps.com/firma/softwexa |
+| İnan Yazılım Firma Rehberi | https://www.firmarehberiizmir.name.tr/firma/1958/izmir-firma-rehberi-softwexa-istanbul-.html |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | KolayKaydet | https://kolaykaydet.com.tr/softwexa |
 | Şirket Burada | https://sirketburada.com/firma/softwexa |
