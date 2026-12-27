@@ -163,6 +163,11 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- rehbertr.com.tr — https://rehbertr.com.tr/firma-ekle (firma bilgileri alındı, inceleme bekliyor)
+- listesi.net — https://listesi.net/firma-ekle (firma bilgileri alındı, inceleme bekliyor)
+- firmalistesi.tr — https://firmalistesi.tr/firma-ekle (firma bilgileri alındı, inceleme bekliyor)
+- firmatr.com.tr — https://firmatr.com.tr/firma-ekle (firma bilgileri alındı, inceleme bekliyor)
+- yerelfirmarehberi.com.tr — https://yerelfirmarehberi.com.tr/firma-ekle (firma bilgileri alındı, inceleme bekliyor)
 - bizizmedya.com.tr — https://www.bizizmedya.com.tr/firma-ekle.php (başvuru alındı, editör incelemesi)
 - globalyayinlar.com — https://www.globalyayinlar.com/firma-ekle.php (başvuru alındı, editör incelemesi)
 - albirhaber.com.tr — https://albirhaber.com.tr/firma-ekle.php (başvuru alındı, editör incelemesi)
