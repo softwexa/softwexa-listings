@@ -113,6 +113,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Araİstanbul — https://araistanbul.com/ucretsiz-firma-ekle (e-posta onaylandı, editör incelemesi)
 - Local Pages — https://localpages.com.tr/firma-ekle (Firma kaydı alındı, onay bekliyor)
 - Şavşat Rehberi — https://savsatrehberi.com.tr/firma-ekle (Başvurunuz Alındı, inceleme; web alanı yok)
+- Kütahya Firma Rehberi — https://kutahyafirmarehberi.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
 
 ## Public index posts
 
