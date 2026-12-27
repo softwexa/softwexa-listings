@@ -26,6 +26,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | HackerNoon | https://app.hackernoon.com/articles/6b2d4b2ae9046d81ca08cb36 |
 | ERP Yazılımları | https://www.erpyazilimlari.com/firmalar/f/softwexa |
 | Firma Rehberi Ekle | https://www.firmarehberiekle.gen.tr/firmalar/softwexa/ |
+| Türkiye Sanayi Siteleri | https://turkiyesanayisiteleri.com/firma/softwexa |
 | FirmaNex | https://www.firmanex.com.tr/firma/softwexa |
 | IndiHunt | https://indihunt.in/products/softwexa |
 | JunkStartups | https://junkstartups.com/startups/softwexa |
@@ -288,7 +289,6 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 
 - Şebin360 — https://sebin360.com/isletme/softwexa (CANLI, onaylandı)
 
-- Türkiye Sanayi Siteleri — https://turkiyesanayisiteleri.com/isletme-ekle (SoftWexa başvurusu alındı, incelemede)
 
 - Şehri Keşfet (Sanal Şehir Rehberi) — https://sanalsehirrehberi.com/hesabim/?islem=firma-ekle (SoftWexa, editör incelemesinde)
 
