@@ -119,6 +119,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Dofollow.Tools — https://dofollow.tools/submit (ücretsiz kontenjan bugün doldu; yarın tekrar)
 
+- Noetio — https://noetio.com/ai-marketing-tools/manage (SoftWexa, inceleme 2 iş günü)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
