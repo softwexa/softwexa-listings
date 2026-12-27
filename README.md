@@ -148,6 +148,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Stkb — https://stkb.org.tr/kayit-formu/ (kayıt alındı, onay bekliyor)
 - İzetd — https://izetd.org.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
 - Akşehir Rehber — https://aksehirrehber.com.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
+- Firmatelefon — https://firmatelefon.com/softwexa (kayıt oldu, e-posta doğrulaması bekliyor)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
