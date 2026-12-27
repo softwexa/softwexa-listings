@@ -183,6 +183,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- 17.org.tr — https://17.org.tr/firma-ekle/ (başvuru alındı, yönetici onayı bekliyor)
 - Mboolo — https://mboolo.com/tr/add (gönderildi, inceleme bekliyor)
 - Firma Bul — https://firmabul.tr/hesabim (başvuru alındı, yönetici onayı bekliyor)
 - 118 Rehber — https://118rehber.com.tr/firma-ekle/ (başvuru alındı, bilgi kontrolü bekliyor)
