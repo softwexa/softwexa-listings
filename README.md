@@ -133,6 +133,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - SiteKayıt (aramakaydet.com) — https://aramakaydet.com/ekle (başvuru alındı, editör incelemesi)
 - DijitalRehber — https://www.dijitalrehber.com/firmakayit (firma kaydı alındı, incelemede)
 - Arkadaş Rehberi — https://arkadas.org.tr/firmanizi-kaydedin/ (kayıt alındı, onay bekliyor)
+- Rehber Sarı (firmalarlistesi.com.tr) — https://firmalarlistesi.com.tr/firma-kayit (başvuru alındı, incelemede)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
