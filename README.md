@@ -42,6 +42,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Yapay Zekâ ve Siber Güvenlik Firma Rehberi | https://www.yapayzekayazilimlari.com/firmalar/f/softwexa |
 | Pazaryeri Yazılımı Firma Rehberi | https://www.pazaryeriyazilimlari.com/firmalar/f/softwexa |
 | Belediye Yazılımı Firma Rehberi | https://www.belediyeyazilimlari.com/firmalar/f/softwexa |
+| KurumsalFirma.net | https://www.kurumsalfirma.net/firma/SoftWexa/18397 |
 
 ## Other profiles
 
@@ -108,7 +109,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Tanıt — https://firmanitanit.com (pending approval, firma 885)
 - 81 İl Firmalar — https://81ilfirmalar.com.tr (pending approval)
 - FirmaAtlas — https://firmaatlas.com (submitted 201, Google Indexing otomasyonu; profil onayda)
-- KurumsalFirma.net — https://kurumsalfirma.net/Ucretsiz-Firma-Ekle (Kayıt Başarılı, onay bekliyor)
+- KurumsalFirma.net — https://www.kurumsalfirma.net/firma/SoftWexa/18397 (live, onaylandı)
 - AMCHAM Dijital Rehber — https://amcham.org.tr/site-ekle/ (Başvurunuz alındı, editör incelemesi)
 - Sektör Tanıtım — https://sektortanitim.com/firma-ekle (kayıt alındı, editör onayı)
 - Almanya.network — https://almanya.network/isletme-ekle/ (kayıt gönderildi, hesap oluştu; onayda)
