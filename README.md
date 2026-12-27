@@ -107,6 +107,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - AMCHAM Dijital Rehber — https://amcham.org.tr/site-ekle/ (Başvurunuz alındı, editör incelemesi)
 - Sektör Tanıtım — https://sektortanitim.com/firma-ekle (kayıt alındı, editör onayı)
 - Almanya.network — https://almanya.network/isletme-ekle/ (kayıt gönderildi, hesap oluştu; onayda)
+- Şehir Bilgi — https://sehirbilgi.com/firma-ekle (Başvurunuz alındı, inceleme sırasında)
 
 ## Public index posts
 
