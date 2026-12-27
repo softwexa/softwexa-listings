@@ -183,6 +183,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- Bucak Rehber — https://visitbucak.tr/panel/kayit (başvuru alındı, inceleme bekliyor)
 - Esnaf Harita — https://esnafharita.com.tr/ucretsiz-kayit (kayıt + panel giriş OK)
 - KOBİ Vitrin — https://kobivitrin.com.tr/basvuru (kayıt + panel giriş OK)
 - Firma Sor (.com.tr) — https://firmasor.com.tr/kayit (kayıt + panel giriş OK)
