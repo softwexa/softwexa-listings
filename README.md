@@ -50,6 +50,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Hacker News (profile) | https://news.ycombinator.com/user?id=softwexa |
 | Substack (SoftWexa Engineering) | https://softwexaengineering.substack.com/ |
 | Türk5 | https://www.turk5.com/?post_type=listing_type&p=95619 |
+| Kick Product | https://kickproduct.com/products/softwexa |
 
 ## Other profiles
 
