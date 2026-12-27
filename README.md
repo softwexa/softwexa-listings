@@ -104,6 +104,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Stepthrough (Ynteractive) — https://ynteractive.com/content/ai-tools/submit
 
 
+- Edverise — https://edverise.com/for-companies (SoftWexa company profile, in review)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
