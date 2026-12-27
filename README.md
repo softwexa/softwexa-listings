@@ -46,6 +46,9 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Ücretsiz Firma Reklamı | https://www.ucretsizfirmareklami.name.tr/firma/1724/izmir-firma-rehberi-softwexa-istanbul-.html |
 | LaunchNest | https://launchnest.io/p/softwexa |
 | ProductWatch | https://productwatch.io/products/softwexa |
+| Startup Fame | https://startupfa.me/s/softwexa |
+| Hacker News (profile) | https://news.ycombinator.com/user?id=softwexa |
+| Substack (SoftWexa Engineering) | https://softwexaengineering.substack.com/ |
 
 ## Other profiles
 
