@@ -40,6 +40,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Toolfound | https://toolfound.com/tool/softwexa |
 | Listed Startups | https://listedstartups.com/companies/softwexa |
 | Yapay Zekâ ve Siber Güvenlik Firma Rehberi | https://www.yapayzekayazilimlari.com/firmalar/f/softwexa |
+| Pazaryeri Yazılımı Firma Rehberi | https://www.pazaryeriyazilimlari.com/firmalar/f/softwexa |
+| Belediye Yazılımı Firma Rehberi | https://www.belediyeyazilimlari.com/firmalar/f/softwexa |
 
 ## Other profiles
 
