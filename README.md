@@ -114,6 +114,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - AI41 — https://ai41.org/submit-ai (e-posta ile başvuru gönderildi)
 
+- IndexFlow — https://indexflow.tech/submit (429 günlük kota; yarın tekrar)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
