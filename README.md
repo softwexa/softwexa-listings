@@ -129,6 +129,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - HADAK — https://hadak.org.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
 - Seyhan Rehber — https://seyhanrehber.com/firma-ekle (başvuru alındı, onay bekliyor)
 - En Firma — https://enfirma.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
+- FirmaKontrol — https://www.firmakontrol.com/firma-ekle (başvuru alındı, incelemede)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 
 ## Public index posts
