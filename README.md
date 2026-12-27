@@ -124,6 +124,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Yerli Rehber — https://yerlirehber.com/user/firmalarim.html (SoftWexa firma id 242, yayın bekliyor)
 
+- Antalia Maps — https://www.antaliamaps.com/firma-ekle.php (Firma Eklendi, yayın bekliyor)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
