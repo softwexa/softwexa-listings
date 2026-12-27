@@ -167,7 +167,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberiniz — https://firmarehberiniz.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
 - FirmaReklamlari — https://firmareklamlari.com/business/add.php (onay bekliyor, 24 saat içinde otomatik yayın)
 - Firmalar.net — https://firmalar.net/hesabim (başvuru incelemede)
-- BenimKobim — https://benimkobim.com/firma-ekle (incelemeye gönderildi)
+- BenimKobim — https://benimkobim.com/firmalar/softwexa (CANLI, onaylandı)
 - Firma Tanıt — https://firmatanit.com/isletme-kaydi.html (başvuru alındı)
 - YellowPages.com.tr — https://yellowpages.com.tr/firma-ekle (Kaydınız başarıyla gerçekleşti)
 - Rehber Şirket — https://rehbersirket.com.tr/firma-ekle/ (başvuru mevcut/kuyrukta; moderasyon bekliyor)
@@ -191,7 +191,7 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 
 - Esnaf Firma — https://www.esnaffirma.com/hesabim (SoftWexa, onay bekliyor)
 
-- Şebin360 — https://sebin360.com/isletme-ekle (SoftWexa başvurusu alındı, telefon doğrulaması bekleniyor)
+- Şebin360 — https://sebin360.com/isletme/softwexa (CANLI, onaylandı)
 
 - Türkiye Sanayi Siteleri — https://turkiyesanayisiteleri.com/isletme-ekle (SoftWexa başvurusu alındı, incelemede)
 
