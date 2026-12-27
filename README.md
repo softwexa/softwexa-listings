@@ -241,3 +241,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Atad.org.tr — https://atad.org.tr/kayit-formu/ (SoftWexa kaydı — 'Bu adres rehberde kayıtlı')
 
 - Bizim Şehrimiz — https://bizimsehrimiz.com/hesabim/kayit?tur=firma (Turnstile headless takıldı)
+
+- Firma Şehri — https://firmasehri.com/dashboard/companies/create-wizard (hesap açıldı, sihirbaz yarım)
