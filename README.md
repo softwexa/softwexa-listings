@@ -108,6 +108,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Sektör Tanıtım — https://sektortanitim.com/firma-ekle (kayıt alındı, editör onayı)
 - Almanya.network — https://almanya.network/isletme-ekle/ (kayıt gönderildi, hesap oluştu; onayda)
 - Şehir Bilgi — https://sehirbilgi.com/firma-ekle (Başvurunuz alındı, inceleme sırasında)
+- İletişim Adresleri — https://iletisimadresleri.com.tr/yeni-firma-kayit (başarıyla gönderildi, onayda)
 
 ## Public index posts
 
