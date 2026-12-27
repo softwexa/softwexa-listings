@@ -49,6 +49,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Startup Fame | https://startupfa.me/s/softwexa |
 | Hacker News (profile) | https://news.ycombinator.com/user?id=softwexa |
 | Substack (SoftWexa Engineering) | https://softwexaengineering.substack.com/ |
+| Türk5 | https://www.turk5.com/?post_type=listing_type&p=95619 |
 
 ## Other profiles
 
@@ -126,7 +127,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Local Pages — https://localpages.com.tr/firma-ekle (Firma kaydı alındı, onay bekliyor)
 - Şavşat Rehberi — https://savsatrehberi.com.tr/firma-ekle (Başvurunuz Alındı, inceleme; web alanı yok)
 - Kütahya Firma Rehberi — https://kutahyafirmarehberi.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
-- Türk5 — https://www.turk5.com/?post_type=listing_type&p=95619 (firma kaydı alındı, onay bekliyor)
+- Türk5 — https://www.turk5.com/?post_type=listing_type&p=95619 (live)
 - Firmandex — https://firmandex.com.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
 - Firmakolik — https://firmakolik.com.tr/firmanizi-kaydedin/ (kayıt alındı, onay bekliyor)
 - Şirket Kaydet — https://sirketkaydet.com/firma-gonder/ (draft gönderildi, onay bekliyor)
