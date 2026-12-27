@@ -51,6 +51,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Substack (SoftWexa Engineering) | https://softwexaengineering.substack.com/ |
 | Türk5 | https://www.turk5.com/?post_type=listing_type&p=95619 |
 | Kick Product | https://kickproduct.com/products/softwexa |
+| FirmaKontrol | https://www.firmakontrol.com/softwexa |
 
 ## Other profiles
 
@@ -138,7 +139,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - HADAK — https://hadak.org.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
 - Seyhan Rehber — https://seyhanrehber.com/firma-ekle (başvuru alındı, onay bekliyor)
 - En Firma — https://enfirma.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
-- FirmaKontrol — https://www.firmakontrol.com/firma-ekle (başvuru alındı, incelemede)
+- FirmaKontrol — https://www.firmakontrol.com/softwexa (live)
 - SiteKayıt (aramakaydet.com) — https://aramakaydet.com/ekle (başvuru alındı, editör incelemesi)
 - DijitalRehber — https://www.dijitalrehber.com/firmakayit (firma kaydı alındı, incelemede)
 - Arkadaş Rehberi — https://arkadas.org.tr/firmanizi-kaydedin/ (kayıt alındı, onay bekliyor)
