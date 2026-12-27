@@ -185,3 +185,5 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 ## About
 
 SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ERP and CRM integrations (Dolibarr, Odoo, Azure Functions, Power Platform, dual-write, OData) and factory shop-floor software for manufacturers and distributors, plus self-hosted products such as Tincup (shared WhatsApp Cloud API inbox) and Dolibarr Suite v2.0.
+
+- Esnaf Firma — https://www.esnaffirma.com/hesabim (SoftWexa, onay bekliyor)
