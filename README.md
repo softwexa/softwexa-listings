@@ -183,6 +183,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- Kentigo — https://kentigo.com.tr/basvuru (kayıt+panel giriş OK; firma yayın durumu moderasyonda)
+- Buldun mu? — https://buldunmu.com.tr/ucretsiz-kayit (kayıt+panel giriş OK; firma yayın durumu moderasyonda)
 - İş Firma Rehberi — https://www.isfirmarehberi.com/uyebilgilerim (üyelik + firma bilgileri kaydedildi)
 - Kurumsal Web — https://www.kurumsal.web.tr/firma-ekle/ (başvuru alındı, Firma No: 66437, onay bekliyor)
 - 17.org.tr — https://17.org.tr/firma-ekle/ (başvuru alındı, yönetici onayı bekliyor)
