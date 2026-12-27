@@ -189,3 +189,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Esnaf Firma — https://www.esnaffirma.com/hesabim (SoftWexa, onay bekliyor)
 
 - Şebin360 — https://sebin360.com/isletme-ekle (SoftWexa başvurusu alındı, telefon doğrulaması bekleniyor)
+
+- Türkiye Sanayi Siteleri — https://turkiyesanayisiteleri.com/isletme-ekle (SoftWexa başvurusu alındı, incelemede)
