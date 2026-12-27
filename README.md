@@ -117,6 +117,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Türk5 — https://www.turk5.com/?post_type=listing_type&p=95619 (firma kaydı alındı, onay bekliyor)
 - Firmandex — https://firmandex.com.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
 - Firmakolik — https://firmakolik.com.tr/firmanizi-kaydedin/ (kayıt alındı, onay bekliyor)
+- Şirket Kaydet — https://sirketkaydet.com/firma-gonder/ (draft gönderildi, onay bekliyor)
 
 ## Public index posts
 
