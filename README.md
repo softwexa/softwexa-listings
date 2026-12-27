@@ -63,6 +63,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | UmayNow | https://www.umaynow.com/tr/c/10dc6155-bd0a-4e4e-b8a8-48ce71f088a7 |
 | BenimKobim | https://benimkobim.com/firmalar/softwexa |
 | Şebin360 | https://sebin360.com/isletme/softwexa |
+| Firma Şehri | https://firmasehri.com/istanbul/adalar/yazilim/softwexa |
 | WEBTE City | https://webtecity.com/index.php?option=com_webtebusiness&view=business&id=4258 |
 | eTooly | https://etooly.eu/tools/softwexa |
 | NoonLaunch | https://noonlaunch.com/product/softwexa |
@@ -242,4 +243,3 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 
 - Bizim Şehrimiz — https://bizimsehrimiz.com/hesabim/kayit?tur=firma (Turnstile headless takıldı)
 
-- Firma Şehri — https://firmasehri.com/dashboard/companies/create-wizard (hesap açıldı, sihirbaz yarım)
