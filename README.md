@@ -121,6 +121,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - Noetio — https://noetio.com/ai-marketing-tools/manage (SoftWexa, inceleme 2 iş günü)
 
+- Yerli Rehber — https://yerlirehber.com/user/firmalarim.html (SoftWexa firma id 242, yayın bekliyor)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
