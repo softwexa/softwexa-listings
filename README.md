@@ -204,3 +204,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Rehber Burada — https://rehberburada.com/firma/istanbul-softwexa (SoftWexa, incelemede)
 
 - GoldFirma — https://goldfirma.com/panel/firma/1453/anasayfa (SoftWexa, onay bekliyor)
+
+- Ankara Kobi — https://ankarakobi.com.tr/panel (SoftWexa, panel 'yayında' diyor — 81 İl Firmalar)
