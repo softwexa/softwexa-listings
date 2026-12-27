@@ -111,6 +111,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - İletişim Adresleri — https://iletisimadresleri.com.tr/yeni-firma-kayit (başarıyla gönderildi, onayda)
 - Kobinerede — https://www.kobinerede.com/firma/uye-ol.html (kayıt tamamlandı, editör incelemesi)
 - Araİstanbul — https://araistanbul.com/ucretsiz-firma-ekle (e-posta onaylandı, editör incelemesi)
+- Local Pages — https://localpages.com.tr/firma-ekle (Firma kaydı alındı, onay bekliyor)
 
 ## Public index posts
 
