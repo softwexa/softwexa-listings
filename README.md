@@ -163,6 +163,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Rehberi Pro — https://firmarehberipro.com/uyekayit/1 (talep alındı, yönetici onayı bekliyor)
 
 ## Turkish directories (TR)
+- Günce (gnchaber.com) — https://www.gnchaber.com/firma-ekle (başvuru alındı, onay bekliyor)
 - aksiyongazetesi.com — https://aksiyongazetesi.com/firma-ekle/ (başvuru alındı, admin incelemesi)
 - redaktor.com.tr — https://redaktor.com.tr/firma-basvurusu (başvuru alındı, admin incelemesi)
 - Çubuk Aksiyon Haber — https://cubukaksiyon.com/firma-ekle/ (başvuru alındı, admin incelemesi)
