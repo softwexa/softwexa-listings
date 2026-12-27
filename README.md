@@ -112,6 +112,8 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 
 - FreeToolr — https://freetoolr.com/ai-directory/submit/ (geçici hata: writer could not finish)
 
+- AI41 — https://ai41.org/submit-ai (e-posta ile başvuru gönderildi)
+
 ## Turkish directories (TR)
 
 - Sektör Rehberim — https://www.sektorrehberim.com/softwexa/7390 (pending approval)
