@@ -299,3 +299,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 
 
 - Birehberden — https://birehberden.com.tr/kayit-basvurusu/ (form doğrulanamadı / POST 500)
+
+- Firma Rehber (firmarehber.web.tr) — https://firmarehber.web.tr/firma-ekle/ (base64 PNG captcha 2captcha ile çözüldü; günlük başvuru limiti — yarın tekrar)
