@@ -43,6 +43,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Pazaryeri Yazılımı Firma Rehberi | https://www.pazaryeriyazilimlari.com/firmalar/f/softwexa |
 | Belediye Yazılımı Firma Rehberi | https://www.belediyeyazilimlari.com/firmalar/f/softwexa |
 | KurumsalFirma.net | https://www.kurumsalfirma.net/firma/SoftWexa/18397 |
+| Ücretsiz Firma Reklamı | https://www.ucretsizfirmareklami.name.tr/firma/1724/izmir-firma-rehberi-softwexa-istanbul-.html |
 
 ## Other profiles
 
