@@ -170,6 +170,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Unmanned Magazine (TR) — https://unmannedmagazine.com/tr/companies/add/ (başvuru gönderildi, editör incelemesi)
 - Kurumsal Türkiye — https://kurumsalturkiye.com/panel/firma/36 (editör onayı bekliyor)
 - Firmaİlan — https://firmailan.com.tr/hesabim/ilanlarim (ilan gönderildi, onay bekliyor)
+- Seo Guide — https://www.seoguide.com.tr/page/ucretsiz-firma-ekle (hızlı firma formu gönderildi, durum teyidi bekliyor)
 
 ## Public index posts
 
