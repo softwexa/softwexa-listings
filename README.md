@@ -122,6 +122,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Firma Dizin — https://firmadizin.com/firma-gonder/ (draft gönderildi, onay bekliyor)
 - Anadolu Rehberim — https://anadolurehberim.com/firma-kaydet/ (kayıt alındı, admin onayı bekliyor)
 - HADAK — https://hadak.org.tr/isletme-kayit-formu/ (kayıt alındı, onay bekliyor)
+- Seyhan Rehber — https://seyhanrehber.com/firma-ekle (başvuru alındı, onay bekliyor)
 
 ## Public index posts
 
