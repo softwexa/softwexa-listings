@@ -114,7 +114,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Local Pages — https://localpages.com.tr/firma-ekle (Firma kaydı alındı, onay bekliyor)
 - Şavşat Rehberi — https://savsatrehberi.com.tr/firma-ekle (Başvurunuz Alındı, inceleme; web alanı yok)
 - Kütahya Firma Rehberi — https://kutahyafirmarehberi.com.tr/firma-kaydi-formu/ (kayıt alındı, onay bekliyor)
-- Türk5 — https://www.turk5.com (üyelik aktif; firma kaydı sektör/konum seçimiyle tamamlanacak)
+- Türk5 — https://www.turk5.com/?post_type=listing_type&p=95619 (firma kaydı alındı, onay bekliyor)
 
 ## Public index posts
 
