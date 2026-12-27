@@ -67,6 +67,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 | Firma Tanıt | https://firmanitanit.com/firmalar/softwexa |
 | İşyeri Maps | https://isyerimaps.com/firma/softwexa |
 | İnan Yazılım Firma Rehberi | https://www.firmarehberiizmir.name.tr/firma/1958/izmir-firma-rehberi-softwexa-istanbul-.html |
+| Firma Konum | https://firmakonum.com/firma/softwexa/ |
 | Connect TR | https://conect.cfd/firma-rehberi/firma/softwexa-istanbul/ |
 | KolayKaydet | https://kolaykaydet.com.tr/softwexa |
 | Şirket Burada | https://sirketburada.com/firma/softwexa |
@@ -172,7 +173,7 @@ Public index of where **SoftWexa** (Microsoft Dynamics 365 F&O extensions, ERP/C
 - Sektör Listesi — https://www.sektorlistesi.com.tr/firma-paneli/profil (incelemede)
 - İşletme Atlası — https://www.isletmeatlas.com.tr/firma-paneli/profil (incelemede)
 - Adres Kadı | Firma Rehberi — https://adreskaydi.com/firma-ekle (firma eklendi, aktifleştirme bekliyor)
-- Firma Konum — https://firmakonum.com/firma-ekle/ (firma gönderildi, onay bekliyor)
+- Firma Konum — https://firmakonum.com/firma/softwexa/ (CANLI, onaylandı)
 - Benim Rehberim — https://www.benimrehberim.com/firma-ekle/ (firma kaydı yapıldı)
 - KıbrısOne — https://www.kibrisone.com/isletme-ekle (başvuru alındı, inceleme sürecinde)
 - Makine Rehber — https://makinerehber.com.tr/firma-ekle (firma kaydı alındı, onay bekliyor)
