@@ -196,3 +196,5 @@ SoftWexa builds Microsoft Dynamics 365 Finance & Operations extensions (X++), ER
 - Türkiye Sanayi Siteleri — https://turkiyesanayisiteleri.com/isletme-ekle (SoftWexa başvurusu alındı, incelemede)
 
 - Şehri Keşfet (Sanal Şehir Rehberi) — https://sanalsehirrehberi.com/hesabim/?islem=firma-ekle (SoftWexa, editör incelemesinde)
+
+- Bilgi Firma Rehberi — https://www.bilgifirmarehberi.com/firmalarim (SOFTWEXA YAZILIM, onay bekliyor)
